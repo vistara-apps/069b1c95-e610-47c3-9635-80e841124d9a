@@ -1,0 +1,14 @@
+{
+  "name": "TokenIntel",
+  "description": "TokenIntel is a Base Mini App built with Zara.",
+  "image": "https://dummyimage.com/1200x628/0a0b0d/ffffff.png&text=OG",
+  "external_url": "https://069b1c95-e610-47c3-9635-80e841124d9a.vercel.app",
+  "properties": {
+    "app": {
+      "name": "TokenIntel",
+      "description": "TokenIntel is a Base Mini App built with Zara.",
+      "url": "https://069b1c95-e610-47c3-9635-80e841124d9a.vercel.app",
+      "icon": "https://0co.to/images/zara-2.png"
+    }
+  }
+}
