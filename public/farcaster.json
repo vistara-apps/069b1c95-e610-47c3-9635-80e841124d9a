@@ -1,0 +1,15 @@
+{
+  "frame": {
+    "name": "TokenIntel",
+    "version": "next",
+    "iconUrl": "https://tokenintel.xyz/icon.png",
+    "splashImageUrl": "https://tokenintel.xyz/splash.png",
+    "splashBackgroundColor": "#1A1A2E",
+    "homeUrl": "https://tokenintel.xyz/home",
+    "webhookUrl": "https://api.tokenintel.xyz/farcaster/webhook"
+  },
+  "accountAssociation": {
+    "header": "Sign to verify your Farcaster identity with TokenIntel and enable personalized features.",
+    "payload": "Verifying your Farcaster identity allows TokenIntel to provide personalized portfolio tracking, alerts, and access to social verification features. This does not grant access to your wallet funds."
+  }
+}

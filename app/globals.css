@@ -1,0 +1,88 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* BASE Theme Colors */
+  --color-bg: hsl(220, 30%, 8%);
+  --color-fg: hsl(210, 20%, 98%);
+  --color-surface: hsl(220, 25%, 12%);
+  --color-primary: #0052ff;
+  --color-accent: #0066ff;
+  --color-base-light: #3385ff;
+  
+  /* Risk Colors */
+  --color-risk-low: hsl(120, 70%, 40%);
+  --color-risk-medium: hsl(40, 90%, 50%);
+  --color-risk-high: hsl(0, 70%, 50%);
+  
+  /* Spacing */
+  --spacing-sm: 8px;
+  --spacing-md: 12px;
+  --spacing-lg: 20px;
+  --spacing-xl: 32px;
+  
+  /* Border Radius */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  
+  /* Shadows */
+  --shadow-card: 0 8px 24px hsla(221, 83%, 53%, 0.12);
+  --shadow-popup: 0 10px 30px hsla(0, 0%, 0%, 0.3);
+}
+
+@layer base {
+  * {
+    @apply border-gray-700;
+  }
+  
+  body {
+    @apply bg-bg text-fg antialiased;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-semibold;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-surface rounded-lg border border-white/10 backdrop-blur-sm;
+  }
+  
+  .btn-primary {
+    @apply bg-primary text-white px-6 py-3 rounded-lg font-medium hover:bg-accent transition-all duration-200 shadow-card;
+  }
+  
+  .btn-secondary {
+    @apply bg-surface text-fg px-6 py-3 rounded-lg font-medium hover:bg-white/5 transition-all duration-200 border border-white/10;
+  }
+  
+  .input-field {
+    @apply bg-surface text-fg px-4 py-3 rounded-lg border border-white/10 focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/20 transition-all duration-200;
+  }
+  
+  .metric-card {
+    @apply glass-card p-4 hover:bg-white/5 transition-all duration-200;
+  }
+  
+  .risk-badge-low {
+    @apply bg-risk-low/20 text-risk-low px-3 py-1 rounded-full text-sm font-medium;
+  }
+  
+  .risk-badge-medium {
+    @apply bg-risk-medium/20 text-risk-medium px-3 py-1 rounded-full text-sm font-medium;
+  }
+  
+  .risk-badge-high {
+    @apply bg-risk-high/20 text-risk-high px-3 py-1 rounded-full text-sm font-medium;
+  }
+}
+
+@layer utilities {
+  .text-gradient {
+    @apply bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent;
+  }
+}
